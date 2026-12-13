@@ -1,0 +1,22 @@
+name: rela_device_test
+description: RELA 蓝牙真机联调示例。
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_selector: 1.1.0
+  flutter_blue_plus: 2.3.16
+  rela_bluetooth_protocol:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

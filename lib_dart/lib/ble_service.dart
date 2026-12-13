@@ -420,7 +420,7 @@ final class _Pending {
   }
 }
 
-/// Phase 1 提供的产品命令。
+/// 单行命令。
 enum _LineCommand {
   /// 查询状态。
   status('STATUS'),
